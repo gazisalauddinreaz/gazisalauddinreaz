@@ -1,16 +1,30 @@
-## Hi there 👋
+# Gazi Salauddin Reaz
 
-<!--
-**gazisalauddinreaz/gazisalauddinreaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Performance Marketer | Paid Ads (Meta main, Google, TikTok)**
 
-Here are some ideas to get you started:
+Dhaka, Bangladesh
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Results
+
+- $3M+ ad budget managed
+- 50+ brands served
+- 17x highest ROAS — BDT 1.45 crore monthly sales for a homemade food brand
+- 16,000 leads in 4 months at $0.21 CPL
+- 6.50x monthly sales growth
+- ROAS 3.76 (e-commerce sales campaign)
+
+## Services & pricing
+
+- Performance Marketing — starting at $600
+- Facebook Campaign Management — starting at $450
+- Google Ads — starting at $450
+- TikTok Ads — starting at $450
+- Video Generation (AI UGC) — $15 per video
+- Script Generation — $10 per script
+- Tracking & Measurement — starting at $80
+
+## Links
+
+- Portfolio: https://gazisalauddinreaz.github.io/
+- LinkedIn: https://www.linkedin.com/in/gazi-salauddin-reaz/
+- WhatsApp: 01627645664
